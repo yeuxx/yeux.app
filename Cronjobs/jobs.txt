@@ -1,0 +1,27 @@
+php /home/ploi/yeux.app/public/cron_indicator_worker.php
+php /home/ploi/yeux.app/public/cron_report_mailer.php
+php php /home/ploi/yeux.app/public/cron_live_monitor.php
+php /home/ploi/yeux.app/public/cron_pair_logos.php
+php /home/ploi/yeux.app/public/cron_auto_trader.php
+php /home/ploi/yeux.app/public/cron_live_monitor_outcomes.php
+php /home/ploi/yeux.app/public/endpoints/cron_auto_trader.php
+php /home/ploi/yeux.app/public/endpoints/cron_auto_trader.php >> /home/ploi/yeux.app/storage/logs/auto_trader.log 2>&1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
